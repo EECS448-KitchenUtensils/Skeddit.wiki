@@ -4,7 +4,7 @@
 
    Next meeting: Tentative
 
-2. B71001 1645 to : Jack, Taylor, and Zane wrote code
+2. B71001 1645 to 1800: Jack, Taylor, and Zane wrote code
 
    From last meeting: Jack began working on Multi-day events
 
