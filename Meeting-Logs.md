@@ -8,6 +8,6 @@
 
    From last meeting: Jack began working on Multi-day events
 
-   For next meeting: 
+   For next meeting: Tasks functionality beta, Admin availability complete and reviewed
 
-   Next meeting: 
+   Next meeting: Tuesday night or Wednesday
