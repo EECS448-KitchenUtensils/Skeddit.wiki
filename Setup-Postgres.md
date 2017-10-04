@@ -6,4 +6,4 @@ We inherited a project that was designed to run on Heroku. Since we probably won
    2. "createuser Skeddit -W" (this will prompt for a password)
 3. Create a db in postgres
    1. "createdb -O Skeddit Skeddit"
-4. Before starting Rails/Rake, always set environment variable "DATABASE_URL" to the following format: "postgres://<username>:<password>@<host>/<dbname>" using export or similar.
+4. Before starting Rails/Rake, always set environment variable "DATABASE_URL" to the following format: "postgres://\<username\>:\<password\>@\<host\>/\<dbname\>" using export or similar.
