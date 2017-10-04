@@ -11,3 +11,6 @@
    For next meeting: Tasks functionality beta, Admin availability complete and reviewed, Rebrand complete
 
    Next meeting: Tuesday night or Wednesday
+3. B71004 1900 to 2230: Jack, Armaan, and Zane wrote code and fought with Rails
+
+  
