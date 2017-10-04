@@ -11,6 +11,12 @@
    For next meeting: Tasks functionality beta, Admin availability complete and reviewed, Rebrand complete
 
    Next meeting: Tuesday night or Wednesday
-3. B71004 1900 to 2230: Jack, Armaan, and Zane wrote code and fought with Rails
+3. B71003 1900 to 2230: Jack, Armaan, and Zane wrote code and fought with Rails
 
-  
+   From last meeting: Jack is about half-way done with multi-day events.
+
+   For next meeting: Tasks functionality beta.
+
+4. B71004 1140 to 1150: SCRUM in class
+
+   Taylor was brought up to speed again. Jack finished fixing the main database models so that work can resume. Task models are done.
