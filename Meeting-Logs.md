@@ -21,7 +21,7 @@
 
    Taylor was brought up to speed again. Jack finished fixing the main database models so that work can resume. Task models are done.
 
-5. B71007 1230 to : Hopefully the last meetup to write code (Jack, Armaan, and Zane)
+5. B71007 1230 to 1600: Hopefully the last meetup to write code (Jack, Armaan, and Zane)
 
    Armaan fixed the 24-48 hour switching
 
